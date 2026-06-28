@@ -4,4 +4,27 @@ i wanna restore again after staged........!!!!
 
 
 
+<<<<<<< HEAD
 hiii
+=======
+
+create a new commit that is commitMASTER branch
+=======
+
+now i wanna create a commit for codepart..
+>>>>>>> codepart
+
+now i merged both 
+
+
+i love git
+  
+i lovee music too
+
+
+helloo this is vidya!!!!  
+
+
+
+CODEPART!!!
+>>>>>>> codepart
