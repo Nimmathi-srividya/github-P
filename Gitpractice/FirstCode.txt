@@ -17,4 +17,11 @@ now i wanna create a commit for codepart..
 now i merged both 
 
 
+<<<<<<< HEAD
 i love myself
+=======
+i love git
+>>>>>>> codepart
+
+
+i wanna be clam 
