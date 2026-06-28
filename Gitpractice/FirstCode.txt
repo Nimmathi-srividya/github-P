@@ -1,5 +1,20 @@
 
 i wanna restore again after staged........!!!!
 
+<<<<<<< HEAD
+ssss    
+
+
+hhhh
+
+
+create a new commit that is commitMASTER branch
+=======
 
 now i wanna create a commit for codepart..
+>>>>>>> codepart
+
+now i merged both 
+
+
+i love git
